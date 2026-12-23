@@ -1,0 +1,25 @@
+{
+  "hello": ["Hello team"],
+  "price": [
+    "How much do you charge?",
+    "website pricing please",
+    "what is the cost?",
+    "pricng"
+  ],
+  "time": ["How long does it take?", "Delivery date?"],
+  "hosting": ["Explain hosting"],
+  "domain": ["Can I use my domain?"],
+  "both": ["Explain domain and hosting"],
+  "contact": ["Can I talk to a human?", "WhatsApp number?"],
+  "services": ["Do you design business websites?"],
+  "portfolio": ["Website for a photographer", "I need a gallery"],
+  "mobile": ["Will it work on mobile?"],
+  "seo": ["Do you provide SEO?"],
+  "thanks": ["Thanks a lot"],
+  "unknown": [
+    "weather tomorrow",
+    "who won the cricket match",
+    "???",
+    "pizza menu"
+  ]
+}

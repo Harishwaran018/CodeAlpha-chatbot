@@ -1,0 +1,417 @@
+{
+  "hello": {
+    "patterns": [
+      "hi",
+      "hello",
+      "hey",
+      "good morning",
+      "hey there",
+      "good evening",
+      "good afternoon",
+      "howdy",
+      "hi there"
+    ],
+    "answer": "Hello! What kind of website are you planning? Try asking about pricing or a portfolio."
+  },
+  "price": {
+    "patterns": [
+      "pricing",
+      "price",
+      "cost",
+      "charges",
+      "how much",
+      "how much for a website",
+      "rates",
+      "budget",
+      "package",
+      "quote",
+      "fees",
+      "prcing"
+    ],
+    "answer": "The demo starter price is {price}. Confirm pages, features and recurring costs before booking."
+  },
+  "time": {
+    "patterns": [
+      "delivery",
+      "how long",
+      "timeline",
+      "when can you launch",
+      "days",
+      "how fast",
+      "deadline",
+      "time required"
+    ],
+    "answer": "Timing depends on pages and content. Share your launch date, photos and page list so the team can estimate delivery."
+  },
+  "hosting": {
+    "patterns": [
+      "hosting",
+      "server",
+      "web hosting",
+      "where is my site stored",
+      "host my site",
+      "hosting plans",
+      "hosting provider",
+      "cloud hosting",
+      "is hosting free",
+      "hosting included"
+    ],
+    "answer": "Hosting stores and serves your website files. Free hosting is unconfirmed. Check the provider and renewal cost before booking."
+  },
+  "domain": {
+    "patterns": [
+      "domain",
+      "domain name",
+      "buy a domain",
+      "com address",
+      "url",
+      "custom domain",
+      "domain registration",
+      "register a domain",
+      "existing domain",
+      "use my current domain"
+    ],
+    "answer": "A domain is your web address. You can connect an existing domain by updating DNS records. Keep registration in your own account."
+  },
+  "both": {
+    "patterns": [
+      "domain and hosting",
+      "hosting vs domain",
+      "domain vs hosting"
+    ],
+    "answer": "A domain is the address visitors type. Hosting is where the site files live. Confirm both renewal costs separately."
+  },
+  "contact": {
+    "patterns": [
+      "contact",
+      "talk to someone",
+      "human",
+      "call",
+      "whatsapp",
+      "email",
+      "reach the team",
+      "book a consultation",
+      "get started",
+      "speak to a person",
+      "real person",
+      "human agent"
+    ],
+    "answer": "WebDuo contact: {contact}. This assistant cannot send a message. Include your pages, budget and deadline in your brief."
+  },
+  "services": {
+    "patterns": [
+      "services",
+      "what do you do",
+      "what can you build",
+      "website design",
+      "need a website",
+      "business website",
+      "what do you offer",
+      "web development",
+      "build me a site",
+      "develop a website"
+    ],
+    "answer": "We design small business sites, landing pages and portfolios. Which features do you need?"
+  },
+  "portfolio": {
+    "patterns": [
+      "photographer",
+      "photography",
+      "wedding",
+      "portfolio",
+      "makeup artist",
+      "gallery",
+      "show my work",
+      "photo gallery",
+      "artist portfolio"
+    ],
+    "answer": "A portfolio can include a curated gallery, service packages and an enquiry button. Start with your best 10 photos."
+  },
+  "mobile": {
+    "patterns": [
+      "mobile",
+      "responsive",
+      "phone",
+      "tablet",
+      "mobile friendly",
+      "smartphone",
+      "mobile layout",
+      "works on phones"
+    ],
+    "answer": "Responsive pages adapt to phones, tablets and desktops. Check the gallery and enquiry form on your own phone before launch."
+  },
+  "seo": {
+    "patterns": [
+      "seo",
+      "google",
+      "search engine",
+      "ranking",
+      "search visibility",
+      "google search",
+      "organic traffic"
+    ],
+    "answer": "Page titles, useful text and fast images help search engines understand your site. Rankings cannot be guaranteed."
+  },
+  "thanks": {
+    "patterns": [
+      "thanks",
+      "thank you",
+      "bye",
+      "thank you so much",
+      "goodbye",
+      "cheers",
+      "see you",
+      "much appreciated"
+    ],
+    "answer": "You’re welcome! Keep your page list and photos handy for the next step."
+  },
+  "maintenance": {
+    "patterns": [
+      "maintenance",
+      "upkeep",
+      "updates after launch",
+      "monthly care",
+      "security updates",
+      "maintenance plans",
+      "ongoing maintenance",
+      "site updates"
+    ],
+    "answer": "Ask for a care plan that specifies updates, checks, backups and monthly costs."
+  },
+  "support": {
+    "patterns": [
+      "support",
+      "customer care",
+      "technical help",
+      "site down",
+      "broken page",
+      "error message",
+      "website not working",
+      "customer support"
+    ],
+    "answer": "Report the affected page, time and error text through Contact. Never send passwords."
+  },
+  "revisions": {
+    "patterns": [
+      "revisions",
+      "changes before launch",
+      "design changes",
+      "revision rounds",
+      "edits",
+      "modify design",
+      "feedback rounds",
+      "how many changes"
+    ],
+    "answer": "Agree on review rounds and the cost of extra edits in the written quote."
+  },
+  "payment": {
+    "patterns": [
+      "payment",
+      "payments",
+      "pay",
+      "deposit",
+      "installments",
+      "payment methods",
+      "advance amount",
+      "invoice"
+    ],
+    "answer": "Confirm deposit, payment milestones and payment method in writing. This chat cannot accept money."
+  },
+  "custom": {
+    "patterns": [
+      "custom design",
+      "unique layout",
+      "bespoke",
+      "templates",
+      "customize",
+      "tailored design",
+      "design from scratch",
+      "personalised design"
+    ],
+    "answer": "Share two reference sites and the elements you like. Specify whether the quote should cover original layouts or template changes."
+  },
+  "shop": {
+    "patterns": [
+      "online store",
+      "ecommerce",
+      "shopping cart",
+      "sell products",
+      "online shop",
+      "checkout",
+      "product catalog",
+      "e commerce"
+    ],
+    "answer": "For a store estimate, list product count, checkout options and shipping regions."
+  },
+  "booking": {
+    "patterns": [
+      "appointment",
+      "booking",
+      "book appointments",
+      "reservation",
+      "booking calendar",
+      "schedule clients",
+      "time slots",
+      "online bookings"
+    ],
+    "answer": "For scheduling, specify opening hours, slot duration and cancellation rules."
+  },
+  "content": {
+    "patterns": [
+      "content",
+      "copywriting",
+      "write text",
+      "website copy",
+      "who writes",
+      "provide images",
+      "photos needed",
+      "write content"
+    ],
+    "answer": "Prepare service descriptions and licensed photos. Confirm who writes and reviews the final copy."
+  },
+  "ownership": {
+    "patterns": [
+      "ownership",
+      "source code",
+      "own the website",
+      "handover",
+      "repository",
+      "who owns",
+      "transfer rights",
+      "code access"
+    ],
+    "answer": "Request written terms for source files, licences and account ownership before work starts."
+  },
+  "redesign": {
+    "patterns": [
+      "redesign",
+      "revamp",
+      "refresh existing site",
+      "update old website",
+      "rebuild",
+      "modernize",
+      "replace old site",
+      "new look"
+    ],
+    "answer": "List what should stay and what needs changing. Include important URLs so redirects can be planned."
+  },
+  "migration": {
+    "patterns": [
+      "migration",
+      "move website",
+      "transfer site",
+      "switch hosts",
+      "migrate",
+      "move my site",
+      "change host",
+      "hosting migration",
+      "switch hosting company",
+      "change hosting providers"
+    ],
+    "answer": "Plan a backup, staging test and DNS switch. Keep the previous host available during verification."
+  },
+  "security": {
+    "patterns": [
+      "ssl",
+      "https",
+      "security",
+      "secure site",
+      "certificate",
+      "data protection",
+      "safe website",
+      "security measures"
+    ],
+    "answer": "Use HTTPS, restricted admin access and timely updates. Ask who monitors certificate renewal."
+  },
+  "speed": {
+    "patterns": [
+      "performance",
+      "speed",
+      "slow loading",
+      "load time",
+      "faster",
+      "optimize images",
+      "page speed",
+      "slow website"
+    ],
+    "answer": "Check large images, scripts and server latency first. Measure again on mobile after changes."
+  },
+  "cms": {
+    "patterns": [
+      "cms",
+      "wordpress",
+      "edit myself",
+      "admin panel",
+      "manage content",
+      "dashboard",
+      "update myself",
+      "self editing"
+    ],
+    "answer": "A CMS lets staff update content. List the sections you need to edit and who should have access."
+  },
+  "location": {
+    "patterns": [
+      "location",
+      "based where",
+      "where are you",
+      "city",
+      "chennai",
+      "office",
+      "remote work",
+      "where located"
+    ],
+    "answer": "The demo represents a Chennai studio. Confirm meeting arrangements directly before travelling."
+  },
+  "languages": {
+    "patterns": [
+      "languages",
+      "multilingual",
+      "tamil",
+      "bilingual",
+      "translation",
+      "english and tamil",
+      "language switcher",
+      "multiple languages"
+    ],
+    "answer": "List each language and who will approve translations. Allow space for longer labels in each layout."
+  },
+  "process": {
+    "patterns": [
+      "process",
+      "steps",
+      "how does it work",
+      "project stages",
+      "workflow",
+      "what happens next",
+      "design process",
+      "project phases"
+    ],
+    "answer": "A typical project starts with a brief, then a layout review, development, testing and handover."
+  },
+  "analytics": {
+    "patterns": [
+      "analytics",
+      "visitor tracking",
+      "traffic reports",
+      "track visitors",
+      "visitor count",
+      "google analytics",
+      "page views",
+      "website statistics"
+    ],
+    "answer": "Choose the actions to measure and agree on privacy and retention settings before enabling tracking."
+  },
+  "backup": {
+    "patterns": [
+      "backup",
+      "backups",
+      "restore",
+      "recovery",
+      "lost files",
+      "recover data",
+      "backup frequency",
+      "restore website"
+    ],
+    "answer": "Specify backup frequency, retention and restore testing in your hosting or care agreement."
+  }
+}

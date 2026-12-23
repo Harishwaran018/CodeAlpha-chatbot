@@ -1,0 +1,9 @@
+legacy: 22/22 correct (100.00%), 0 failed. Unknown rejected 4/4. Mean retrieval 0.623 ms.
+
+unseen: 70/70 correct (100.00%), 0 failed. Unknown rejected 8/8. Mean retrieval 0.604 ms.
+
+holdout: 66/70 correct (94.29%), 4 failed. Unknown rejected 7/8. Mean retrieval 0.659 ms.
+Give me a quote for a small business | price -> services (0.704)
+Hosting versus domain name | both -> domain (0.849)
+Could you move my site to another server? | migration -> hosting (0.737)
+Which dog breed is friendly? | unknown -> mobile (0.666)

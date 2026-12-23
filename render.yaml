@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: webduo-cloudassist
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: ADMIN_TOKEN
+        generateValue: true
+      - key: DB_PATH
+        value: /data/cloud.db

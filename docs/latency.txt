@@ -1,0 +1,1 @@
+70 sequential localhost POST requests. Mean 2.23 ms, maximum 6.06 ms.

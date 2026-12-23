@@ -1,0 +1,88 @@
+{
+  "hello": ["Hi WebDuo!", "good evening everyone"],
+  "price": [
+    "What's your starting price?",
+    "How much would a simple website cost me?"
+  ],
+  "time": ["How long until launch?", "What's your typical delivery timeline?"],
+  "hosting": [
+    "Do you handle web hostng?",
+    "Which hosting provider do you recommend?"
+  ],
+  "domain": ["Can you register my domain name?", "Do I need a custom domain?"],
+  "both": [
+    "Explain hosting and domains",
+    "What's the difference between a domain and hosting?"
+  ],
+  "contact": ["Can I call your team?", "How can we reach you by email?"],
+  "services": [
+    "What services are available?",
+    "Do you build websites for businesses?"
+  ],
+  "portfolio": [
+    "Showcase my wedding pictures",
+    "I want a photographer portfolio"
+  ],
+  "mobile": ["Is the layout responsive?", "Will my website work on a tablet?"],
+  "seo": [
+    "Can you improve Google ranking?",
+    "Do you offer seach engine optimisation?"
+  ],
+  "thanks": ["Thank you for your help", "bye now"],
+  "maintenance": [
+    "How much is monthly maintenance?",
+    "Do you handle upkeep after launch?"
+  ],
+  "support": ["I need technical support", "My page is broken"],
+  "revisions": ["Are design revisions included?", "How many rounds of edits?"],
+  "payment": [
+    "Can we pay in installments?",
+    "What payment methods are accepted?"
+  ],
+  "custom": ["I want a bespoke website", "Do you use design templates?"],
+  "shop": [
+    "Can I sell my products online?",
+    "Can you build an ecommerce store?"
+  ],
+  "booking": [
+    "Can clients reserve time slots?",
+    "Can I add appointment booking?"
+  ],
+  "content": ["Who writes the copy?", "Do you offer copywriting services?"],
+  "ownership": [
+    "Who owns the completed website?",
+    "Can I get the source code?"
+  ],
+  "redesign": [
+    "Can you revamp my current website?",
+    "I need a redesign for an old page"
+  ],
+  "migration": [
+    "Help me migrate my website",
+    "Can we switch hosting providers?"
+  ],
+  "security": ["Is an SSL certificate included?", "Will you enable HTTPS?"],
+  "speed": ["My site is loading slowly", "Can you improve page speed?"],
+  "cms": ["Can I edit pages myself?", "Can we use WordPress?"],
+  "location": ["Which city are you in?", "Are you based in Chennai?"],
+  "languages": [
+    "Can my site be bilingual?",
+    "Do you support multiple languages?"
+  ],
+  "process": ["Describe your workflow", "What are the steps involved?"],
+  "analytics": [
+    "Can we track website visitors?",
+    "Can you add Google Analytics?"
+  ],
+  "backup": ["Do you keep daily backups?", "How can we restore lost files?"],
+  "unknown": [
+    "Who won yesterday's match?",
+    "Tell me a joke",
+    "How do I cook rice?",
+    "weather forecast",
+    "What is the capital of Japan?",
+    "Solve 5 plus 7",
+    "Can you order pizza?",
+    "zzqqaapp"
+  ]
+}
